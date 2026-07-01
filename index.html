@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <meta name='description' content='Atelier Coffee — a premium, modern coffee storefront with a refined shopping experience.' />
+    <title>Atelier Coffee</title>
+    <link rel='preconnect' href='https://fonts.googleapis.com' />
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin />
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap' rel='stylesheet' />
+    <link rel='stylesheet' href='styles.css' />
+  </head>
+  <body>
+    <div class='page-loader' id='pageLoader'>
+      <div class='loader-ring'></div>
+    </div>
+
+    <header class='site-header'>
+      <div class='nav-shell'>
+        <a class='brand' href='#top'>
+          <span class='brand-mark'>☕</span>
+          <span class='brand-copy'>
+            <strong>Atelier</strong>
+            <small>Coffee</small>
+          </span>
+        </a>
+
+        <button class='menu-toggle' id='menuToggle' aria-label='Toggle navigation'>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class='main-nav' id='mainNav'>
+          <a href='#products'>Shop</a>
+          <a href='#categories'>Categories</a>
+          <a href='#about'>Story</a>
+          <a href='#reviews'>Reviews</a>
+        </nav>
+
+        <div class='nav-actions'>
+          <button class='pill-button' id='searchTrigger' type='button'>Search</button>
+          <button class='cart-toggle' id='cartToggle' type='button' aria-label='Open cart'>
+            Bag
+            <span class='cart-count' id='cartCount'>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id='top'>
+      <section class='hero container reveal'>
+        <div class='hero-copy'>
+          <p class='eyebrow'>Small-batch, single-origin</p>
+          <h1>The ritual of elevated coffee.</h1>
+          <p class='hero-text'>Discover velvety espresso blends, airy pour-overs, and rare beans sourced with intention for your daily ritual.</p>
+          <div class='hero-actions'>
+            <a class='button button-primary' href='#products'>Shop collection</a>
+            <a class='button button-secondary' href='#about'>Our story</a>
+          </div>
+          <div class='hero-stats'>
+            <div>
+              <strong>4.9/5</strong>
+              <span>Rated by coffee lovers</span>
+            </div>
+            <div>
+              <strong>Free</strong>
+              <span>Shipping over $45</span>
+            </div>
+            <div>
+              <strong>48h</strong>
+              <span>Roasted to order</span>
+            </div>
+          </div>
+        </div>
+
+        <div class='hero-visual'>
+          <div class='hero-card'>
+            <img src='https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80' alt='Artisan coffee setup' />
+            <div class='hero-badge'>
+              <span>Signature blend</span>
+              <strong>Velvet Ember</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class='section container reveal' id='products'>
+        <div class='section-heading'>
+          <div>
+            <p class='eyebrow'>Curated essentials</p>
+            <h2>Featured products</h2>
+          </div>
+          <div class='toolbar'>
+            <label class='search-field'>
+              <svg viewBox='0 0 24 24'><path d='M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 0 8.5 8.5' /></svg>
+              <input id='searchInput' type='search' placeholder='Search beans, espresso...' />
+            </label>
+            <select id='sortSelect'>
+              <option value='popularity'>Sort by popularity</option>
+              <option value='price-low'>Price: low to high</option>
+              <option value='price-high'>Price: high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class='filter-row'>
+          <div class='chip-group' id='categoryFilters'></div>
+        </div>
+
+        <div class='product-grid' id='productGrid'></div>
+      </section>
+
+      <section class='section container reveal' id='categories'>
+        <div class='section-heading'>
+          <div>
+            <p class='eyebrow'>Explore by mood</p>
+            <h2>Browse our categories</h2>
+          </div>
+        </div>
+
+        <div class='category-grid'>
+          <article class='category-card'>
+            <h3>Signature blends</h3>
+            <p>Layered, balanced roasts that feel like velvet in a cup.</p>
+          </article>
+          <article class='category-card'>
+            <h3>Single origin</h3>
+            <p>Traceable beans with clear notes from distinct growing regions.</p>
+          </article>
+          <article class='category-card'>
+            <h3>Brewing gear</h3>
+            <p>Elevate your ritual with sculptural pour-over essentials.</p>
+          </article>
+          <article class='category-card'>
+            <h3>Gift sets</h3>
+            <p>Thoughtfully wrapped sets designed for thoughtful gifting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class='section container reveal'>
+        <div class='section-heading'>
+          <div>
+            <p class='eyebrow'>The favorites</p>
+            <h2>Best sellers</h2>
+          </div>
+        </div>
+        <div class='product-grid' id='bestSellerGrid'></div>
+      </section>
+
+      <section class='section about-section container reveal' id='about'>
+        <div class='about-copy'>
+          <p class='eyebrow'>Crafted with intention</p>
+          <h2>Quiet luxury for the modern coffee ritual.</h2>
+          <p>Atelier Coffee pairs small-batch roasting with a considered design language, delivering rare beans and refined brewing accessories that feel as beautiful as they taste.</p>
+          <ul class='about-list'>
+            <li>Roasted in small batches</li>
+            <li>Direct trade sourcing with transparent stories</li>
+            <li>Designed to feel elevated at home or on the go</li>
+          </ul>
+        </div>
+        <div class='about-visual'>
+          <img src='https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80' alt='Coffee beans and artful presentation' />
+        </div>
+      </section>
+
+      <section class='section container reveal' id='reviews'>
+        <div class='section-heading'>
+          <div>
+            <p class='eyebrow'>Loved by the community</p>
+            <h2>Customer reviews</h2>
+          </div>
+        </div>
+
+        <div class='review-grid'>
+          <article class='review-card'>
+            <p>'The packaging feels like a luxury object and the coffee tastes like it was made for slow mornings.'</p>
+            <div>
+              <strong>Leah M.</strong>
+              <span>Verified buyer</span>
+            </div>
+          </article>
+          <article class='review-card'>
+            <p>'Every order feels thoughtful — beautifully roasted beans and a service experience that feels elevated.'</p>
+            <div>
+              <strong>Jules A.</strong>
+              <span>Verified buyer</span>
+            </div>
+          </article>
+          <article class='review-card'>
+            <p>'I keep coming back for the black sesame latte blend. It is rich, balanced, and stunning.'</p>
+            <div>
+              <strong>Cam R.</strong>
+              <span>Verified buyer</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class='section newsletter-section container reveal'>
+        <div class='newsletter-card'>
+          <div>
+            <p class='eyebrow'>Stay in the loop</p>
+            <h2>Join the Atelier list.</h2>
+            <p>Receive first access to limited releases, seasonal pairings, and member-only offers.</p>
+          </div>
+          <form class='newsletter-form' id='newsletterForm'>
+            <input type='email' placeholder='Your email address' required />
+            <button class='button button-primary' type='submit'>Subscribe</button>
+          </form>
+          <p class='form-message' id='formMessage' aria-live='polite'></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class='site-footer'>
+      <div class='container footer-shell'>
+        <div>
+          <a class='brand footer-brand' href='#top'>
+            <span class='brand-mark'>☕</span>
+            <span class='brand-copy'>
+              <strong>Atelier</strong>
+              <small>Coffee</small>
+            </span>
+          </a>
+          <p>Refined coffee, crafted for slow rituals and bold beginnings.</p>
+        </div>
+        <div class='footer-links'>
+          <a href='#products'>Shop</a>
+          <a href='#about'>About</a>
+          <a href='#reviews'>Reviews</a>
+        </div>
+      </div>
+    </footer>
+<div class="developer-credit">
+    © 2026 Atelier Coffee. Designed & Developed by <strong>Amit</strong>.
+</div>
+    <div class='cart-backdrop' id='cartBackdrop'></div>
+    <aside class='cart-panel' id='cartPanel' aria-hidden='true'>
+      <div class='cart-header'>
+        <div>
+          <p class='eyebrow'>Your bag</p>
+          <h3>Order summary</h3>
+        </div>
+        <button class='icon-button' id='closeCart' type='button' aria-label='Close cart'>×</button>
+      </div>
+      <div class='cart-items' id='cartItems'></div>
+      <div class='cart-summary'>
+        <div class='summary-row'><span>Subtotal</span><strong id='cartSubtotal'>$0.00</strong></div>
+        <div class='summary-row'><span>Shipping</span><strong>Free</strong></div>
+        <div class='summary-row total'><span>Total</span><strong id='cartTotal'>$0.00</strong></div>
+        <button class='button button-primary full-width' id='checkoutButton' type='button'>Checkout</button>
+      </div>
+    </aside>
+
+    <div class='toast' id='toast'></div>
+
+    <script src='script.js'></script>
+  </body>
+</html>
